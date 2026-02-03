@@ -1,0 +1,33 @@
+{
+  "Admins": [
+    {
+      "UserId": "admin",
+      "Password": "Admin@123",
+      "Name": "Default Admin"
+    }
+  ],
+  "Underwriters": [
+    {
+      "UnderwriterId": 1,
+      "Name": "John Underwriter",
+      "DateOfBirth": "1990-01-01T00:00:00",
+      "JoiningDate": "2023-02-02T00:00:00+05:30",
+      "Password": "John@123"
+    },
+    {
+      "UnderwriterId": 2,
+      "Name": "Jane Underwriter",
+      "DateOfBirth": "1992-05-10T00:00:00",
+      "JoiningDate": "2024-02-02T00:00:00+05:30",
+      "Password": "Jane@123"
+    },
+    {
+      "UnderwriterId": 3,
+      "Name": "Sam Underwriter",
+      "DateOfBirth": "1995-03-20T00:00:00",
+      "JoiningDate": "2025-02-02T00:00:00+05:30",
+      "Password": "Sam@123"
+    }
+  ],
+  "VehicleInsurances": []
+}
